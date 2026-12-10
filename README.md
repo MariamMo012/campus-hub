@@ -1,6 +1,6 @@
 # Campus Hub (Smart University Services)
 
-A mobile app that gathers daily university services in one place: announcements, class timetable, course materials, grades and campus events.
+A mobile app that gathers daily university services in one place: announcements, class timetable, course materials, grades and campus events.  
 Built for students, instructors and admins.
 
 CS303 Mobile - course project.
